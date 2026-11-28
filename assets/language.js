@@ -71,6 +71,7 @@
   };
 
   const news = {
+    'paper-scrid': '预印本 <strong>SCRiD</strong> 已发布于 arXiv。',
     'paper-scoutcache': '预印本 <strong>ScoutCache</strong> 已发布于 arXiv。',
     'paper-dedca': '已获 NeurIPS 2026 录用的论文 <strong>DEDCA</strong> 现已发布于 arXiv。',
     'paper-cube': '预印本 <strong>CUBE</strong> 已发布于 arXiv，目前正在审稿中。',
